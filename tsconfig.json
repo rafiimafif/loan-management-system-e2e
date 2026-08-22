@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "outDir": "./dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@test-data/*": ["./test-data/*"],
+      "@utils/*": ["./utils/*"],
+      "@pages/*": ["./pages/*"]
+    }
+  },
+  "include": ["tests/**/*.ts", "utils/**/*.ts", "pages/**/*.ts", "fixtures/**/*.ts"],
+  "exclude": ["node_modules"]
+}

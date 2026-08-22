@@ -1,0 +1,24 @@
+{
+  "validBorrower": {
+    "firstName": "John",
+    "lastName": "Mwale",
+    "dateOfBirth": "1990-05-15",
+    "gender": "Male",
+    "nationalId": "123456/78/9",
+    "phone": "+260971234567",
+    "email": "john.mwale@example.com",
+    "address": "123 Cairo Road, Lusaka",
+    "occupation": "Software Engineer",
+    "employer": "Tech Solutions Ltd",
+    "monthlyIncome": "15000",
+    "nextOfKin": {
+      "name": "Jane Mwale",
+      "relationship": "Spouse",
+      "phone": "+260972345678"
+    }
+  },
+  "minimalBorrower": {
+    "firstName": "Jane",
+    "lastName": "Banda"
+  }
+}

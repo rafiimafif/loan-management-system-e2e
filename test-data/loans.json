@@ -1,0 +1,12 @@
+{
+  "validLoan": {
+    "principalAmount": "10000",
+    "loanDuration": "3",
+    "loanStatus": "requested",
+    "monthlyIncome": "15000",
+    "employmentMonths": "24",
+    "existingDebts": "2000",
+    "creditHistoryMonths": "36",
+    "previousDefaults": "0"
+  }
+}

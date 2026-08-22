@@ -1,0 +1,27 @@
+{
+  "testCredentials": {
+    "admin": {
+      "email": "admin@test.com",
+      "password": "password123",
+      "name": "Test Admin",
+      "role": "super_admin"
+    }
+  },
+  "invalidCredentials": {
+    "wrongPassword": {
+      "email": "admin@test.com",
+      "password": "wrongpassword"
+    },
+    "nonExistentUser": {
+      "email": "nonexistent@test.com",
+      "password": "password123"
+    }
+  },
+  "registrationData": {
+    "validBusiness": {
+      "name": "QA Test Business",
+      "email": "qa-test-business@example.com",
+      "password": "TestPassword123!"
+    }
+  }
+}
